@@ -24,4 +24,4 @@ layer_script("Level_Palette_End", function()
 });
 
 layer_y("Loop_Art", 32);
-bz_loop(2560, 896);
+bz_loop(2496, 896);
