@@ -1,0 +1,27 @@
+setup_stage("BRIDGE", 0, snd_bgm_bz, [spr_animal_flicky, spr_animal_pocky], rm_level_select, 99);
+
+var _h = sprite_get_height(spr_bg_ghz_6);
+
+bg_parallax("Clouds_1", 0.375, -0.03125, -1, 0);
+bg_parallax("Clouds_2", 0.375, -0.03125, -0.5, 0);
+bg_parallax("Clouds_3", 0.375, -0.03125, -0.25, 0);
+bg_parallax("Mountains_1", 0.375, -0.03125, 0, 0);
+bg_parallax("Mountains_2", 0.5, -0.03125, 0, 0);
+bg_parallax_scaled("Lake", 0.5, -0.03125, 0, 0, 0.5 + (_h - 1) / (_h * 2), 1, -1);
+
+pal_load(PALETTE_MAP_PLAYER, spr_pal_player);
+pal_load(PALETTE_MAP_LEVEL, spr_pal_ghz_level);
+pal_set_rotation(PALETTE_MAP_LEVEL, [0, 1, 2, 3], 6, 1, 4);
+
+layer_script("Level_Palette_Start", function()
+{
+    pal_draw(PALETTE_MAP_LEVEL);
+});
+
+layer_script("Level_Palette_End", function()
+{
+    pal_draw_stop();
+});
+
+layer_y("Loop_Art", 32);
+bz_loop(2560, 896);

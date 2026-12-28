@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"view_edit",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"view_edit",
+  "parent":{
+    "name":"Renderer",
+    "path":"folders/Functions/Renderer.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
